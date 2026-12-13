@@ -36,7 +36,7 @@ frontend reaches the backend by two different paths:
   it is derived from `BACKEND_URL`; auth cookies and redirects are issued
   against it, so it must match the URL the browser actually uses.
 - **`FRONTEND_URL`** — used by the backend to build links back into the web app
-  (e.g. resource links in tool output and MCP OAuth redirects).
+  (e.g. resource links in tool output — chat, board, and card URLs — and MCP OAuth redirects).
 
 These have to agree. If the browser loads the app from one origin but
 `BETTER_AUTH_URL` points somewhere else, sign-in cookies won't stick.
